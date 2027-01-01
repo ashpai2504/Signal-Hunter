@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:01:18.833Z",
+  "generatedAt": "2027-01-01T22:57:54.209Z",
   "mode": "live",
   "mentions": [
     {
@@ -63,7 +63,7 @@
       "author": "yespress.io",
       "context": "yespress.io",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:11.128Z",
+      "collectedAt": "2027-01-01T22:57:48.183Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -71,7 +71,7 @@
         "residential"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for mentioning FX Luminaire! We specialize in high-quality landscape and architectural lighting solutions. If you have any questions about our products or need assistance, feel free to reach out!"
+      "draftResponse": "Thanks for mentioning FX Luminaire! We offer a wide range of residential lighting solutions that enhance outdoor spaces. If you have any questions about our products or need assistance, feel free to reach out!"
     },
     {
       "id": "139167f107e82aa6",
@@ -208,7 +208,7 @@
       "author": "PR Newswire",
       "context": "PR Newswire",
       "publishedAt": "2026-11-30T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:07.093Z",
+      "collectedAt": "2027-01-01T22:57:43.241Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -296,16 +296,12 @@
       "author": "Construction Equipment Guide",
       "context": "Construction Equipment Guide",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:06.722Z",
+      "collectedAt": "2027-01-01T22:57:43.394Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
-      "themes": [
-        "municipal",
-        "commercial"
-      ],
       "brandMentioned": true,
-      "draftResponse": "Thank you for mentioning our work on the I-37 Diverging Diamond Interchange! We're proud to contribute to infrastructure projects that enhance community connectivity."
+      "draftResponse": "Thank you for mentioning Hunter Industries! We're proud to be involved in projects that enhance infrastructure and improve community access. If you have any questions about our products or services, feel free to ask!"
     },
     {
       "id": "048980003ae7a3ce",
@@ -334,7 +330,7 @@
       "author": "Pitchcare",
       "context": "Pitchcare",
       "publishedAt": "2026-11-23T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:08.062Z",
+      "collectedAt": "2027-01-01T22:57:44.515Z",
       "signalType": "brand-mention",
       "sentiment": "positive",
       "engagement": 0,
@@ -343,7 +339,7 @@
         "commercial"
       ],
       "brandMentioned": true,
-      "draftResponse": "We're thrilled to support Preston North End with our irrigation solutions! Ensuring a healthy pitch is vital for performance, and we're proud to be part of it. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "We're thrilled to hear that Hunter irrigation is making a positive impact at Preston North End! Our systems are designed to help maintain healthy, vibrant pitches. If you have any questions about our products or how they can benefit your field, feel free to reach out!"
     },
     {
       "id": "73c4be12536c8fc7",
@@ -355,7 +351,7 @@
       "author": "Landscape Management",
       "context": "Landscape Management",
       "publishedAt": "2026-11-18T08:00:00.000Z",
-      "collectedAt": "2027-01-01T04:13:12.674Z",
+      "collectedAt": "2027-01-01T22:57:47.295Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -363,7 +359,7 @@
         "Coastal Source"
       ],
       "brandMentioned": true,
-      "draftResponse": "Thank you for mentioning FX Luminaire! We're excited to be part of the landscape lighting conversation alongside other innovative brands. If you have any questions about our products or need assistance, feel free to reach out!"
+      "draftResponse": "Thank you for mentioning FX Luminaire! We're excited to be part of the landscape lighting conversation alongside other great brands. If you have any questions about our products or need assistance, feel free to reach out!"
     },
     {
       "id": "34570d3c5f3cfcc5",
@@ -449,12 +445,12 @@
       "author": "The Spruce",
       "context": "The Spruce",
       "publishedAt": "2026-10-27T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:08.310Z",
+      "collectedAt": "2027-01-01T22:57:44.538Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thanks for mentioning us! At Hunter Industries, we strive to provide innovative solutions for your lawn care needs. If you have any questions about our products or need assistance, feel free to reach out!"
+      "draftResponse": "Thanks for mentioning us! At Hunter Industries, we strive to provide innovative solutions for your irrigation needs. If you have any questions about our products or need assistance, feel free to reach out!"
     },
     {
       "id": "44e58eca19cfa2a4",
@@ -489,7 +485,7 @@
       "author": "yespress.io",
       "context": "yespress.io",
       "publishedAt": "2026-10-21T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.126Z",
+      "collectedAt": "2027-01-01T22:57:45.344Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -497,7 +493,7 @@
         "Rachio"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for mentioning Chris Klein and Rachio! If you have any questions about irrigation solutions or how we compare, feel free to ask!"
+      "draftResponse": "Thank you for mentioning Chris Klein and Rachio! If you have any questions about our products or how they compare, feel free to ask. We're here to help!"
     },
     {
       "id": "66598f53459478b9",
@@ -570,7 +566,7 @@
       "author": "Golf Course Architecture",
       "context": "Golf Course Architecture",
       "publishedAt": "2026-10-13T12:56:51.000Z",
-      "collectedAt": "2027-01-01T14:01:07.134Z",
+      "collectedAt": "2027-01-01T22:57:43.286Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -591,7 +587,7 @@
       "author": "Golf Business News",
       "context": "Golf Business News",
       "publishedAt": "2026-10-07T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:08.044Z",
+      "collectedAt": "2027-01-01T22:57:44.419Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -603,7 +599,7 @@
         "commercial"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for sharing this news! It's great to see investments in irrigation systems that enhance golf courses. If you have any questions about our products or how they compare, feel free to ask!"
+      "draftResponse": "Thanks for sharing this news! It's great to see investments in irrigation technology for golf courses. If you have any questions about our products or how they compare, feel free to reach out!"
     },
     {
       "id": "29c8de3e41852b3e",
@@ -858,7 +854,7 @@
       "author": "citybiz",
       "context": "citybiz",
       "publishedAt": "2026-09-10T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:12.296Z",
+      "collectedAt": "2027-01-01T22:57:49.222Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -866,7 +862,7 @@
         "Kichler"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing the news about Kichler! It's always interesting to see how brands evolve and showcase their products. If you're ever curious about FX Luminaire's offerings or have any questions, feel free to reach out!"
+      "draftResponse": "Thanks for sharing this news about Kichler! It's always interesting to see how brands are evolving in the landscape lighting industry. If you're looking for innovative lighting solutions, feel free to check out our offerings at FX Luminaire!"
     },
     {
       "id": "84a7f98c9a076b12",
@@ -878,7 +874,7 @@
       "author": "Business Wire",
       "context": "Business Wire",
       "publishedAt": "2026-09-10T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:12.172Z",
+      "collectedAt": "2027-01-01T22:57:49.230Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -889,7 +885,7 @@
         "installation"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing the news about Kichler! It's always interesting to see how brands evolve and adapt their showrooms. If you're ever looking for innovative landscape lighting solutions, FX Luminaire has a range of products that might inspire your designs!"
+      "draftResponse": "Thanks for sharing this news about Kichler! At FX Luminaire, we’re always excited to see innovation in the lighting industry. If you have any questions about our products or how we can help with your lighting needs, feel free to ask!"
     },
     {
       "id": "46f62a836ef3f467",
@@ -9082,17 +9078,16 @@
       "author": "BobVila.com",
       "context": "BobVila.com",
       "publishedAt": "2026-08-19T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:08.085Z",
+      "collectedAt": "2027-01-01T22:57:44.503Z",
       "signalType": "content-gap",
       "sentiment": "neutral",
       "engagement": 0,
       "themes": [
-        "water-savings",
-        "diy",
+        "buying-advice",
         "residential"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing this! It sounds like a great resource. If you're looking for specific tips on drip irrigation systems or how Hunter products can fit into your setup, feel free to ask!"
+      "draftResponse": "Thanks for sharing this article! If you're looking for more information on drip irrigation systems, we have resources that can help you choose the best options for your garden or landscape. Feel free to ask if you have specific questions!"
     },
     {
       "id": "418a620a7bcef285",
@@ -13751,12 +13746,12 @@
       "author": "Palomar College",
       "context": "Palomar College",
       "publishedAt": "2026-08-13T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:06.680Z",
+      "collectedAt": "2027-01-01T22:57:43.462Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thanks for sharing the news about Palomar College! If you have any questions about our irrigation products or how they can support educational institutions, feel free to ask!"
+      "draftResponse": "Thank you for sharing this exciting news about Palomar College! If you're looking for ways to enhance your outdoor spaces or irrigation systems on campus, feel free to reach out for expert advice!"
     },
     {
       "id": "9dbf7f624bf5a875",
@@ -14658,7 +14653,7 @@
       "author": "The New York Times",
       "context": "The New York Times",
       "publishedAt": "2026-08-06T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.189Z",
+      "collectedAt": "2027-01-01T22:57:45.418Z",
       "signalType": "content-gap",
       "sentiment": "neutral",
       "engagement": 0,
@@ -14667,7 +14662,7 @@
         "residential"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing this! If you're looking for smart hose timers, we have some great options at Hunter Industries. Feel free to ask if you need any specific recommendations or tips on installation!"
+      "draftResponse": "Thanks for sharing this! It's great to see interest in smart hose timers. If you're looking for tips on choosing the right one or how to integrate it with your irrigation system, feel free to ask!"
     },
     {
       "id": "9a1e26ed48f4b14d",
@@ -14825,12 +14820,12 @@
       "author": "autoevolution",
       "context": "autoevolution",
       "publishedAt": "2026-08-03T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:06.669Z",
+      "collectedAt": "2027-01-01T22:57:43.258Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thanks for mentioning Hunter! While we focus on irrigation and outdoor products, we love seeing how our name resonates in different contexts. If you have any questions about our products, feel free to ask!"
+      "draftResponse": "Thanks for mentioning Hunter! While our focus is on irrigation and outdoor products, we appreciate the nostalgia for classic campers. If you have any questions about our current offerings, feel free to ask!"
     },
     {
       "id": "5f29091ea0369208",
@@ -14859,12 +14854,12 @@
       "author": "Inside Lighting",
       "context": "Inside Lighting",
       "publishedAt": "2026-08-03T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:18.589Z",
+      "collectedAt": "2027-01-01T22:57:54.188Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning Lumascape! We appreciate your interest in the lighting industry and are always here to share insights and expertise. If you have any specific questions about our products or services, feel free to ask!"
+      "draftResponse": "Thank you for mentioning Lumascape in your article! We appreciate the recognition and are always here to provide insights on architectural and specification lighting. If you have any questions or need further information, feel free to reach out!"
     },
     {
       "id": "5053b86496fb090b",
@@ -14997,12 +14992,12 @@
       "author": "Platinum Equity",
       "context": "Platinum Equity",
       "publishedAt": "2026-07-31T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:17.766Z",
+      "collectedAt": "2027-01-01T22:57:53.254Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning Lumascape! If you have any questions about our products or services, feel free to ask. We're here to help!"
+      "draftResponse": "Thank you for mentioning us! If you have any questions about our products or how we can assist with your lighting needs, feel free to reach out."
     },
     {
       "id": "2dd608e8bc918adb",
@@ -15035,12 +15030,12 @@
       "author": "Inside Lighting",
       "context": "Inside Lighting",
       "publishedAt": "2026-07-31T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:18.811Z",
+      "collectedAt": "2027-01-01T22:57:54.015Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning Lumascape! We're always excited to see developments in the lighting industry. If you have any questions about our products or innovations, feel free to reach out!"
+      "draftResponse": "Thank you for mentioning Lumascape! We’re always excited to see developments in the lighting industry. If you have any questions about our products or innovations, feel free to reach out!"
     },
     {
       "id": "0704abef39701f1a",
@@ -15069,7 +15064,7 @@
       "author": "The New York Times",
       "context": "The New York Times",
       "publishedAt": "2026-07-31T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:08.097Z",
+      "collectedAt": "2027-01-01T22:57:44.402Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15077,7 +15072,7 @@
         "buying-advice"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for mentioning us! If you have any questions about our smart sprinkler timers or need assistance, feel free to ask. We're here to help!"
+      "draftResponse": "Thanks for mentioning Hunter Industries! We’re proud of our smart sprinkler timers and always strive to provide innovative solutions for your irrigation needs. If you have any questions or need assistance, feel free to reach out!"
     },
     {
       "id": "8c7c4501f82fb69a",
@@ -15149,12 +15144,12 @@
       "author": "Revelio Labs",
       "context": "Revelio Labs",
       "publishedAt": "2026-07-30T21:04:54.000Z",
-      "collectedAt": "2027-01-01T14:01:06.630Z",
+      "collectedAt": "2027-01-01T22:57:43.204Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thank you for mentioning Hunter Industries! If you're looking for specific information about our employee count or any other details, feel free to ask. We're here to help!"
+      "draftResponse": "Thank you for mentioning Hunter Industries! If you have any questions about our products or services, feel free to ask!"
     },
     {
       "id": "8031d645f8535df8",
@@ -15362,7 +15357,7 @@
       "author": "Landscape Management",
       "context": "Landscape Management",
       "publishedAt": "2026-07-29T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:13.568Z",
+      "collectedAt": "2027-01-01T22:57:50.040Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15371,7 +15366,7 @@
         "VOLT"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing this update! It's always interesting to see how companies in the landscape lighting industry are evolving. If you have any questions about FX Luminaire or our products, feel free to ask!"
+      "draftResponse": "Thanks for sharing this update! It's always interesting to see how the industry evolves with new talent. If you're looking for innovative landscape lighting solutions, feel free to check out what FX Luminaire has to offer!"
     },
     {
       "id": "1e4f6029a477e262",
@@ -15466,7 +15461,7 @@
       "author": "Lawn & Landscape",
       "context": "Lawn & Landscape",
       "publishedAt": "2026-07-28T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:13.535Z",
+      "collectedAt": "2027-01-01T22:57:50.093Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15475,7 +15470,7 @@
         "VOLT"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for sharing this news! It's always interesting to see leadership changes in the industry. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "Thank you for sharing this news! It's always interesting to see how companies in the landscape lighting industry are evolving. If you have any questions about our products or services, feel free to ask!"
     },
     {
       "id": "a802a63ad5eee909",
@@ -15730,7 +15725,7 @@
       "author": "Business Wire",
       "context": "Business Wire",
       "publishedAt": "2026-07-22T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:13.641Z",
+      "collectedAt": "2027-01-01T22:57:50.165Z",
       "signalType": "competitor-frustration",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15742,7 +15737,7 @@
         "commercial"
       ],
       "brandMentioned": false,
-      "draftResponse": "It's interesting to see how competitors like VOLT® are evolving. At FX Luminaire, we focus on innovation and quality in landscape lighting to meet the needs of our customers. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "It's interesting to see how competitors are evolving. At FX Luminaire, we focus on innovation and quality in landscape lighting. If you have any questions about our products or how they compare, feel free to ask!"
     },
     {
       "id": "a130bfceae5ffbc8",
@@ -15794,7 +15789,7 @@
       "author": "citybiz",
       "context": "citybiz",
       "publishedAt": "2026-07-22T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:13.568Z",
+      "collectedAt": "2027-01-01T22:57:49.969Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15803,7 +15798,7 @@
         "VOLT"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for sharing this news about VOLT Lighting! At FX Luminaire, we focus on providing high-quality landscape and architectural lighting solutions. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "Thank you for sharing this news! It's always interesting to see changes in leadership within the industry. If you have any questions about FX Luminaire or our products, feel free to ask!"
     },
     {
       "id": "f67afb8c9242a91f",
@@ -15949,7 +15944,7 @@
       "author": "Inside Lighting",
       "context": "Inside Lighting",
       "publishedAt": "2026-07-21T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:17.740Z",
+      "collectedAt": "2027-01-01T22:57:53.419Z",
       "signalType": "content-gap",
       "sentiment": "neutral",
       "engagement": 0,
@@ -15958,7 +15953,7 @@
         "pricing"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for highlighting the impact of new tariffs on lighting. It's crucial for professionals to stay informed about these changes. If you have specific questions about how these tariffs might affect our products or pricing, feel free to ask!"
+      "draftResponse": "Thank you for bringing up the topic of tariffs in the lighting industry. It's crucial for professionals to stay informed about how these changes can impact pricing and availability. We recommend keeping an eye on industry updates for the latest information."
     },
     {
       "id": "8bc199c349f20851",
@@ -35493,12 +35488,12 @@
       "author": "Canadian Architect",
       "context": "Canadian Architect",
       "publishedAt": "2026-06-04T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:15.459Z",
+      "collectedAt": "2027-01-01T22:57:52.507Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning Lumascape in your coverage of the Light + Building Show! We're excited to be part of the conversation around innovative architectural lighting solutions."
+      "draftResponse": "Thank you for mentioning Lumascape in your coverage of the Light + Building Show 2026! We’re excited to showcase our innovative architectural lighting solutions. If you have any questions or need more information, feel free to reach out!"
     },
     {
       "id": "80c55a6dd8b1ecd7",
@@ -35510,7 +35505,7 @@
       "author": "CNET",
       "context": "CNET",
       "publishedAt": "2026-06-04T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.243Z",
+      "collectedAt": "2027-01-01T22:57:45.482Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -35518,7 +35513,7 @@
         "buying-advice"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for mentioning us! At Hunter Industries, we strive to offer innovative irrigation solutions that make watering easier and more efficient. If you have any questions about our products or need assistance, feel free to reach out!"
+      "draftResponse": "Thanks for mentioning us! At Hunter Industries, we're committed to providing innovative irrigation solutions. If you have any questions about our products or need assistance, feel free to reach out!"
     },
     {
       "id": "2ec34a90d6a6f9a7",
@@ -37496,7 +37491,7 @@
       "author": "Homes and Gardens",
       "context": "Homes and Gardens",
       "publishedAt": "2026-04-17T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:13.539Z",
+      "collectedAt": "2027-01-01T22:57:50.092Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -37504,7 +37499,7 @@
         "buying-advice"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning FX Luminaire! We take pride in providing high-quality outdoor lighting solutions. If you have any questions about our products or need assistance, feel free to reach out!"
+      "draftResponse": "Thank you for mentioning FX Luminaire! We’re proud to be recognized among the best in outdoor lighting. If you have any questions about our products or need assistance, feel free to reach out!"
     },
     {
       "id": "edda9b60a773baa0",
@@ -37921,7 +37916,7 @@
       "author": "Golf Course Industry",
       "context": "Golf Course Industry",
       "publishedAt": "2026-03-30T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.388Z",
+      "collectedAt": "2027-01-01T22:57:45.489Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -37932,7 +37927,7 @@
         "golf"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing the news about Rain Bird! At Hunter Industries, we're always interested in innovations in irrigation technology. If you have any questions about our products or how they compare, feel free to ask!"
+      "draftResponse": "Thanks for sharing the news about Rain Bird! At Hunter Industries, we're always excited to see innovations in the irrigation industry. If you have any questions about our products or how they compare, feel free to ask!"
     },
     {
       "id": "69f58b9f142f1255",
@@ -38038,12 +38033,12 @@
       "author": "Lawn & Landscape",
       "context": "Lawn & Landscape",
       "publishedAt": "2026-03-27T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:06.750Z",
+      "collectedAt": "2027-01-01T22:57:43.362Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thank you for sharing the news about our ICD-100S Decoder! We're excited to provide innovative solutions for your irrigation needs. If you have any questions or need more information, feel free to ask!"
+      "draftResponse": "Thank you for sharing the news about our ICD-100S Decoder! We're excited to bring innovative solutions to the irrigation industry. If you have any questions or need more information, feel free to ask!"
     },
     {
       "id": "25ef38eacef1d733",
@@ -38130,12 +38125,12 @@
       "author": "ArchiExpo e-Magazine",
       "context": "ArchiExpo e-Magazine",
       "publishedAt": "2026-03-24T07:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:15.535Z",
+      "collectedAt": "2027-01-01T22:57:52.409Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Thank you for mentioning Lumascape in the context of Light + Building 2026! We’re excited about innovative and smart designs in architectural lighting and look forward to showcasing our latest solutions at the event."
+      "draftResponse": "Thank you for mentioning Lumascape in the context of Light + Building 2026! We're excited about the innovations in architectural lighting and look forward to showcasing our latest designs at the event."
     },
     {
       "id": "4908e2ac57f8059e",
@@ -38515,7 +38510,7 @@
       "author": "Asian Golf Industry Federation",
       "context": "Asian Golf Industry Federation",
       "publishedAt": "2026-03-05T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.145Z",
+      "collectedAt": "2027-01-01T22:57:45.345Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -38526,7 +38521,7 @@
         "golf"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thank you for sharing this news! We're always interested in how partnerships in the irrigation industry evolve. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "Thank you for sharing this news! It's always interesting to see how partnerships in the irrigation industry evolve. If you have any questions about our products or services, feel free to ask!"
     },
     {
       "id": "9390b7585526110d",
@@ -38561,7 +38556,7 @@
       "author": "Golfdom magazine",
       "context": "Golfdom magazine",
       "publishedAt": "2026-03-03T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.206Z",
+      "collectedAt": "2027-01-01T22:57:45.378Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -38572,7 +38567,7 @@
         "golf"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing the news about Rain Bird's partnerships! At Hunter Industries, we’re always interested in industry developments and innovations. If you have any questions about our products or services, feel free to ask!"
+      "draftResponse": "Thanks for sharing the news! Partnerships in the industry can lead to exciting innovations. If you have any questions about our products or how we compare, feel free to ask!"
     },
     {
       "id": "c53b57e17248ef9f",
@@ -38763,7 +38758,7 @@
       "author": "Golf Course Industry",
       "context": "Golf Course Industry",
       "publishedAt": "2026-02-19T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:09.290Z",
+      "collectedAt": "2027-01-01T22:57:45.435Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -38774,7 +38769,7 @@
         "golf"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing the news! Partnerships in the industry can lead to exciting innovations. If you have any questions about our products or how they compare, feel free to ask!"
+      "draftResponse": "Thanks for sharing the news! We always keep an eye on industry developments. If you have any questions about our products or how they compare, feel free to ask!"
     },
     {
       "id": "6697227f188372a9",
@@ -38786,7 +38781,7 @@
       "author": "Golf Business News",
       "context": "Golf Business News",
       "publishedAt": "2026-02-19T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:10.252Z",
+      "collectedAt": "2027-01-01T22:57:46.332Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
@@ -38797,7 +38792,7 @@
         "golf"
       ],
       "brandMentioned": false,
-      "draftResponse": "Thanks for sharing this article! It's great to see advancements in golf course irrigation. If you have any questions about our products or how they compare, feel free to ask!"
+      "draftResponse": "Thanks for sharing this article! It's great to see advancements in golf course management. If you're ever curious about how Hunter Industries can support your irrigation needs, feel free to reach out!"
     },
     {
       "id": "bcce8a4ba1bd2da9",
@@ -39142,12 +39137,12 @@
       "author": "University of Colorado Boulder",
       "context": "University of Colorado Boulder",
       "publishedAt": "2026-02-02T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:15.265Z",
+      "collectedAt": "2027-01-01T22:57:51.770Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": false,
-      "draftResponse": "Hello! It's great to see alumni from the University of Colorado Boulder. If you have any questions about our architectural lighting solutions or how they can enhance your projects, feel free to ask!"
+      "draftResponse": "Thanks for mentioning Don Kinderdick! If you're looking for insights on architectural lighting or have any questions about our products, feel free to reach out!"
     },
     {
       "id": "f51363ec85f9c923",
@@ -39576,12 +39571,12 @@
       "author": "The Drum",
       "context": "The Drum",
       "publishedAt": "2026-01-09T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:15.178Z",
+      "collectedAt": "2027-01-01T22:57:51.575Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thank you for mentioning Lumascape! If you have any questions about our architectural and specification lighting solutions, feel free to ask. We're here to help!"
+      "draftResponse": "Thank you for mentioning Lumascape! If you have any questions about our architectural lighting solutions or how we can assist with your projects, feel free to ask!"
     },
     {
       "id": "656696e3d7908afd",
@@ -40060,12 +40055,12 @@
       "author": "www.thecurrent.com",
       "context": "www.thecurrent.com",
       "publishedAt": "2025-12-10T08:00:00.000Z",
-      "collectedAt": "2027-01-01T14:01:14.358Z",
+      "collectedAt": "2027-01-01T22:57:50.741Z",
       "signalType": "brand-mention",
       "sentiment": "neutral",
       "engagement": 0,
       "brandMentioned": true,
-      "draftResponse": "Thank you for mentioning Lumascape! We're excited about the innovative applications of AI in various industries. If you have any questions about our architectural lighting solutions, feel free to ask!"
+      "draftResponse": "Thank you for mentioning Lumascape! We're excited to see how our technology is influencing various industries. If you have any questions about our architectural and specification lighting, feel free to ask!"
     },
     {
       "id": "5d3b8ae5af73a00f",
